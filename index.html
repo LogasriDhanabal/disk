@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Disk Scheduling Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Disk Scheduling Visualizer</h1>
+
+  <!-- INPUT PANEL -->
+  <div class="card input-panel">
+
+    <input id="requests" placeholder="Requests e.g. 98,183,37,122,14,124,65,67" />
+    <input id="head" type="number" placeholder="Initial Head Position" />
+    <input id="diskSize" type="number" placeholder="Disk Size (e.g. 199)" />
+
+    <select id="direction">
+      <option value="right">Right →</option>
+      <option value="left">← Left</option>
+    </select>
+
+    <div class="buttons">
+      <button onclick="runAlgo('fcfs')">FCFS</button>
+      <button onclick="runAlgo('sstf')">SSTF</button>
+      <button onclick="runAlgo('scan')">SCAN</button>
+      <button onclick="runAlgo('cscan')">C-SCAN</button>
+      <button onclick="runAlgo('look')">LOOK</button>
+      <button onclick="runAlgo('clook')">C-LOOK</button>
+      <button class="all" onclick="runAll()">RUN ALL</button>
+    </div>
+
+  </div>
+
+  <!-- INFO -->
+  <div class="card info">
+    <h3>Algorithm Info</h3>
+    <p>FCFS: Serves requests in arrival order.</p>
+    <p>SSTF: Chooses nearest request first.</p>
+    <p>SCAN: Moves like elevator until end then reverses.</p>
+    <p>C-SCAN: Moves one direction and jumps back.</p>
+    <p>LOOK: SCAN but stops at last request.</p>
+    <p>C-LOOK: Circular LOOK movement.</p>
+  </div>
+
+  <!-- VISUALIZATION -->
+  <div class="card">
+    <h2>Disk Visualization</h2>
+    <div id="disk"></div>
+    <svg id="path"></svg>
+  </div>
+
+  <!-- OUTPUT -->
+  <div class="card">
+    <h2>Result</h2>
+    <div id="output"></div>
+  </div>
+
+  <div class="card">
+    <h2>Comparison</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Algorithm</th>
+          <th>Seek Time</th>
+        </tr>
+      </thead>
+      <tbody id="compare"></tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

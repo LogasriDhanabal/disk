@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1e293b;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2563eb;
+}
+
+/* simple card */
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+/* inputs */
+input, select {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #2563eb;
+}
+
+/* buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #e2e8f0;
+  transition: 0.2s;
+  font-weight: 500;
+}
+
+button:hover {
+  background: #cbd5e1;
+}
+
+button.all {
+  grid-column: span 3;
+  background: #22c55e;
+  color: white;
+}
+
+/* disk bar */
+#disk {
+  position: relative;
+  height: 60px;
+  background: #eef2ff;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+/* request points */
+.point {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: #ef4444;
+  border-radius: 50%;
+  top: 26px;
+}
+
+/* head */
+.head {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #facc15;
+  border-radius: 50%;
+  top: 24px;
+  transition: all 0.5s linear;
+}
+
+/* svg line */
+svg {
+  position: absolute;
+  width: 100%;
+  height: 60px;
+}
+
+line {
+  stroke: #3b82f6;
+  stroke-width: 2;
+}
+
+/* table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td, th {
+  border: 1px solid #e2e8f0;
+  padding: 8px;
+  text-align: center;
+}
+
+.best {
+  background: #dcfce7;
+}
